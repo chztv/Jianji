@@ -20,22 +20,23 @@
 
 按年份分卷 `2026.md`、`2026-part-02.md`（约 200 条或 1MB 分卷），格式与 Shiori 2.0 兼容：
 
-```markdown
+````markdown
 ---
 shiori_format_version: 1
 ---
+# Bookmarks
 
-## [Typography and interface design](https://example.com/design)
+## [Typography and interface design](<https://example.com/design>)
 
 ```yaml shiori
 tags: ["design", "reading"]
-created: 2026-12-30T15:00:00+08:00
+created: "2026-12-30T15:00:00+08:00"
 private: false
 read_later: false
 ```
 
 Notes 支持任意 Markdown。
-```
+````
 
 - 未知元数据字段会原样保留。
 - 同一 URL 重复保存时原地更新，保留原 `created`。
