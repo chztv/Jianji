@@ -43,7 +43,7 @@ Notes 支持任意 Markdown。
 
 ## 安装
 
-直接下载 [Releases](https://github.com/chztv/Jiqnji/releases) 中的 `Jianji.zip`，解压后把 `笺记.app` 拖到 `/Applications` 即可（universal 二进制，Apple Silicon 与 Intel 均可，需 macOS 13+）。
+直接下载 [Releases](https://github.com/chztv/Jianji/releases) 中的 `Jianji.zip`，解压后把 `笺记.app` 拖到 `/Applications` 即可（universal 二进制，Apple Silicon 与 Intel 均可，需 macOS 13+）。
 
 如果是从浏览器下载的，Gatekeeper 可能提示「无法验证开发者」（本项目使用 ad-hoc 签名，未购买 Apple Developer ID）。任选其一：
 
